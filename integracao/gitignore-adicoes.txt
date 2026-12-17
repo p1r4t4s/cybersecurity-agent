@@ -1,0 +1,13 @@
+# Acrescentar ao .gitignore existente, sem remover regras originais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.py[cod]
+.venv/
+.hermes/
